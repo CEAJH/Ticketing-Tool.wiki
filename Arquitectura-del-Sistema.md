@@ -1,20 +1,59 @@
-# 🧩 Arquitectura del Sistema
+🏗️ 2. Arquitectura del Sistema
 
-El sistema Ticketing-Tool está diseñado con una arquitectura simple, funcional y fácil de mantener.
+🧩 Arquitectura del Sistema
 
-## 🔹 Componentes Principales
+El sistema Ticketing-Tool está diseñado bajo una arquitectura simple, eficiente y fácil de mantener.
 
-### Frontend
-- PHP nativo
-- HTML5
-- CSS3
+🔹 Componentes Principales
+Frontend
 
-### Backend
-- PHP 7.4+
+PHP nativo
 
-### Base de Datos
-- MySQL 5.7+
-- Tablas: clients, tickets, users*(próxima versión)*
+HTML5
 
-## 🔹 Flujo del Sistema
+CSS3
 
+(Se considera Bootstrap/Tailwind en futuras versiones)
+
+Backend
+
+PHP 7.4+
+
+Comunicación directa a MySQL
+
+Base de Datos
+
+Modelo básico:
+
+Tabla clients
+
+Tabla tickets
+
+Tabla users (planeada)
+
+🔹 Flujo del Sistema
+
+El usuario accede al sistema.
+
+Puede registrar clientes.
+
+Puede crear tickets asociados a cada cliente.
+
+La base de datos almacena la información.
+
+El administrador puede gestionar tickets y clientes.
+
+🔹 Diagrama Lógico (Texto)
+Usuario → Interface PHP → Controladores PHP → Base de Datos MySQL → Respuesta a Usuario
+
+🔹 Estructura de Archivos
+/Ticketing-Tool
+│── /assets
+│── /css
+│── /config
+│    └── db.php
+│── /views
+│── index.php
+│── clientes.php
+│── tickets.php
+│── README.md
